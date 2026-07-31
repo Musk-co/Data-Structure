@@ -7,6 +7,8 @@ int sum_tail(int n, int acc) {
     return sum_tail(n-1, acc + n);
 }
 
+
+
 int main() {
     int n;
     printf("Enter n: ");
